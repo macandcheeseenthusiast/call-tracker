@@ -1,0 +1,6 @@
+{
+  "name": "Insurance Call Tracker",
+  "description": "A pink and blue themed call tracker for insurance agents to monitor calls, quotes, and sold policies on a daily, weekly, and monthly basis, with export backups to Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
